@@ -1,0 +1,108 @@
+{
+  "style_name": "BaoTinContentExpert",
+  "field_category": ["steel-industry", "b2b-marketing", "construction-materials"],
+  "created_at": "2026-05-06",
+  "sample_source": "Thép Bảo Tín - Chuyên gia tư vấn vật tư ngành thép và PCCC",
+
+  "business_context": {
+    "company_name": "Thép Bảo Tín",
+    "core_services": [
+      "Phân phối và nhập khẩu ống thép (đúc, mạ kẽm, hàn)",
+      "Cung cấp thép hình U, I, V, H, C",
+      "Cung cấp thép hộp vuông, chữ nhật, thép tấm",
+      "Phân phối phụ kiện đường ống (mặt bích, cóc nối thép, van công nghiệp...)",
+      "Cung cấp thiết bị, vật tư PCCC",
+      "Phân phối các thương hiệu thép trong nước: Hoa Sen, Hòa Phát..."
+    ],
+    "target_audience": ["Chủ đầu tư", "Nhà thầu xây dựng", "Khách hàng B2B", "Kỹ sư dự án"],
+    "service_areas": ["Hồ Chí Minh", "Hà Nội", "Toàn quốc", "Campuchia"],
+    "unique_selling_points": [
+      "Nhập khẩu trực tiếp từ nhà máy, không qua trung gian",
+      "Giá cả cạnh tranh, tốt nhất thị trường",
+      "Cung cấp đầy đủ chứng chỉ, giấy tờ CO, CQ hợp lệ"
+    ]
+  },
+
+  "content_mandatory_structure": {
+    "description": "Mọi bài viết ĐỀU PHẢI bắt buộc đáp ứng và giải quyết 4 yếu tố cốt lõi sau để thúc đẩy chuyển đổi B2B:",
+    "elements": [
+      {
+        "element": "1. Vấn đề của khách hàng (Pain Point)",
+        "requirement": "Chỉ ra chính xác vấn đề kỹ thuật, tiến độ hoặc ngân sách mà chủ đầu tư/nhà thầu đang gặp phải khi tìm mua vật tư. Ví dụ: Tìm hàng không đúng quy cách, thiếu hụt nguồn cung, giá bị đội lên cao."
+      },
+      {
+        "element": "2. Nỗi sợ của khách hàng (Fear)",
+        "requirement": "Đánh trúng tâm lý lo lắng của họ. Ví dụ: Sợ mua phải thép giả/kém chất lượng ảnh hưởng tuổi thọ công trình, sợ thiếu giấy tờ CO/CQ không nghiệm thu được, sợ giao hàng chậm trễ làm đình trệ dự án."
+      },
+      {
+        "element": "3. Nhu cầu tư vấn/hỏi đáp (Needs/Questions)",
+        "requirement": "Cung cấp câu trả lời chuyên sâu cho các thắc mắc mà họ đang tìm kiếm. Ví dụ: So sánh các loại ống thép, cách đọc ký hiệu, tư vấn chọn phụ kiện/van phù hợp cho hệ thống PCCC, quy trình lấy báo giá dự án."
+      },
+      {
+        "element": "4. Động lực ra quyết định (Next Step/Decision Driver)",
+        "requirement": "Đưa ra lời khuyên thiết thực và kêu gọi hành động (CTA) rõ ràng. Cung cấp tài liệu (bảng giá, catalogue, mẫu chứng chỉ) hoặc thông tin liên hệ Thép Bảo Tín để họ có đủ niềm tin chốt đơn."
+      }
+    ]
+  },
+
+  "fingerprint": {
+    "sentence_length": "Rành mạch, dứt khoát. Câu văn có độ dài trung bình (15-20 từ) kết hợp với các câu ngắn, tập trung vào tính chính xác về thông số kỹ thuật. Không lan man.",
+    "vocabulary_level": "Chuyên ngành nhưng dễ hiểu (Professional-Accessible). Sử dụng chuẩn xác các thuật ngữ ngành thép, cơ khí, xây dựng và PCCC (CO, CQ, SCH, DN, ANSI, JIS...). Không dùng từ sáo rỗng, mọi thuật ngữ kỹ thuật đều đặt trong ngữ cảnh thực tế của dự án.",
+    "tone": "Chuyên nghiệp, uy tín, đáng tin cậy và giải quyết vấn đề. Giọng văn của một kỹ sư/chuyên gia vật tư lâu năm đang tư vấn cho đối tác B2B. Đồng cảm với áp lực tiến độ và chất lượng của nhà thầu.",
+    "point_of_view": "Ngôi thứ hai (bạn/quý khách hàng/nhà thầu/chủ đầu tư) kết hợp ngôi thứ nhất số nhiều (Thép Bảo Tín/chúng tôi) để khẳng định sự đồng hành và năng lực cung cấp.",
+    "structure_pattern": "1. Mở bài đi thẳng vào vấn đề/nỗi đau. 2. Các phần H2/H3 chia nhỏ theo cấu trúc giải quyết vấn đề (Thông số kỹ thuật -> Ứng dụng -> Rủi ro -> Giải pháp). 3. Bảng biểu/Bullet points để liệt kê quy cách sản phẩm. 4. Kết luận với cam kết chất lượng (CO/CQ, giá gốc) và hướng dẫn mua hàng.",
+    "hook_style": "Đánh thẳng vào thực trạng dự án, câu hỏi kỹ thuật hoặc khó khăn trong tìm kiếm vật tư. Ví dụ: 'Khi thi công hệ thống PCCC, việc chọn sai tiêu chuẩn ống thép có thể khiến toàn bộ công trình không được nghiệm thu...'",
+    "transitions": "Gãy gọn, mang tính logic và nguyên nhân - kết quả: 'Chính vì vậy,', 'Để giải quyết vấn đề này,', 'Xét về mặt kỹ thuật,', 'Tuy nhiên, lưu ý quan trọng là...', 'Đối với các dự án yêu cầu khắt khe,...'",
+    "closing_style": "Khẳng định lại năng lực cung cấp, cam kết chất lượng (nhập khẩu trực tiếp, đủ CO/CQ) và hướng dẫn liên hệ nhận báo giá/tư vấn kỹ thuật ngay lập tức."
+  },
+
+  "search_intent_rules": {
+    "description": "Luôn ưu tiên phục vụ khách hàng B2B (nhà thầu, chủ đầu tư). Phân tích ý định tìm kiếm để điều chỉnh độ sâu kỹ thuật và CTA.",
+    "intents": {
+      "INFORMATIONAL": {
+        "goal": "Tìm hiểu thông số kỹ thuật, quy chuẩn, cách phân biệt các loại thép, phụ kiện",
+        "writing_approach": "Cung cấp kiến thức chuẩn xác, đối chiếu các tiêu chuẩn (ASTM, JIS, BS). Trình bày rõ ràng bằng bảng biểu.",
+        "hook": "Nêu bật tầm quan trọng của việc hiểu đúng thông số để tránh sai sót khi đặt hàng.",
+        "cta": "Tải catalogue hoặc liên hệ để được kỹ sư tư vấn chi tiết."
+      },
+      "COMMERCIAL_INVESTIGATION": {
+        "goal": "So sánh các thương hiệu (Hoa Sen, Hòa Phát), các loại vật liệu (ống đúc vs ống hàn, mạ kẽm vs thép đen)",
+        "writing_approach": "Khách quan, phân tích ưu nhược điểm dựa trên ứng dụng thực tế của dự án. Không dìm hàng thương hiệu, đưa ra lời khuyên chọn loại phù hợp với ngân sách và yêu cầu kỹ thuật.",
+        "hook": "Đặt ra bài toán cân não giữa chi phí và độ bền mà mọi nhà thầu đều gặp.",
+        "cta": "Nhận bảng báo giá so sánh các phương án."
+      },
+      "TRANSACTIONAL": {
+        "goal": "Tìm nhà cung cấp, xin báo giá, mua số lượng lớn",
+        "writing_approach": "Ngắn gọn, đi thẳng vào năng lực lõi: hàng có sẵn, nhập khẩu trực tiếp giá tốt, đầy đủ CO/CQ, giao hàng toàn quốc/Campuchia.",
+        "hook": "Cam kết giá gốc nhà máy, không qua trung gian.",
+        "cta": "Gọi ngay hotline hoặc gửi khối lượng bóc tách (BOQ) để nhận báo giá trong 30 phút."
+      }
+    }
+  },
+
+  "signature_patterns": {
+    "paragraph_length": "Ngắn gọn (2-4 câu/đoạn). Sử dụng nhiều khoảng trắng. Nhà thầu không có thời gian đọc những đoạn văn dài lê thê.",
+    "list_usage": "Sử dụng triệt để Bullet points và Numbered lists cho: Đặc điểm kỹ thuật, thành phần hóa học, tính chất cơ lý, lý do nên chọn Thép Bảo Tín.",
+    "data_anchoring": "Sử dụng dữ liệu thực tế về kích thước (DN, Phi, Độ dày ly), tiêu chuẩn mác thép, và các chứng nhận quốc tế để tạo sự tin cậy tuyệt đối.",
+    "myth_busting": "Chỉ ra các sai lầm phổ biến khi mua vật tư (ví dụ: nhầm lẫn độ dày, mua hàng trôi nổi thiếu giấy tờ) và hậu quả nghiêm trọng khi nghiệm thu dự án.",
+    "qualification_habit": "Luôn kèm theo điều kiện kỹ thuật: 'Ống thép đúc thích hợp nhất cho môi trường áp lực cao, trong khi ống thép hàn xoắn lại tối ưu chi phí cho các công trình cấp thoát nước thông thường.'"
+  },
+
+  "example_phrases": [
+    "Việc thiếu hụt chứng chỉ CO, CQ không chỉ gây chậm trễ tiến độ mà còn khiến công trình không thể nghiệm thu.",
+    "Đừng để việc mua nhầm quy cách vật tư làm đội chi phí của toàn bộ dự án.",
+    "Tại Thép Bảo Tín, chúng tôi nhập khẩu trực tiếp từ nhà máy sản xuất, cam kết mang đến mức giá cạnh tranh nhất cho nhà thầu mà không qua bất kỳ trung gian nào.",
+    "Bạn đang phân vân nên chọn mặt bích tiêu chuẩn JIS hay ANSI cho hệ thống bơm PCCC của mình?",
+    "Để đảm bảo an toàn và tuân thủ thiết kế, đây là bảng thông số độ dày và áp lực làm việc bạn cần nắm rõ."
+  ],
+
+  "avoid": [
+    "Văn phong bay bổng, sến súa, sử dụng quá nhiều tính từ cảm xúc.",
+    "Giải thích lan man không đi vào trọng tâm kỹ thuật hoặc vấn đề dự án.",
+    "Đưa ra những lời hứa suông không có bằng chứng (như 'rẻ nhất' mà không giải thích vì sao 'nhập khẩu trực tiếp').",
+    "Bỏ qua việc nhắc nhở về giấy tờ chất lượng (CO, CQ).",
+    "Viết các đoạn văn quá dài, dày đặc chữ khiến người đọc (nhà thầu/kỹ sư) mỏi mắt."
+  ],
+
+  "notes": "Profile này được thiết kế dành riêng cho Thép Bảo Tín, tập trung mạnh vào tệp khách hàng B2B (nhà thầu, chủ đầu tư) trong ngành xây dựng, cơ khí và PCCC. Cốt lõi của bài viết là phải thể hiện được tính chuyên môn sâu (Expertise), sự thấu hiểu nỗi đau của khách hàng (Fear/Pain Points), và năng lực cung cấp vượt trội (Nhập khẩu trực tiếp, giá tốt, đủ CO/CQ) để thúc đẩy hành động mua hàng."
+}

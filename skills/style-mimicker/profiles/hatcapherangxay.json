@@ -1,0 +1,175 @@
+{
+  "style_name": "HatCaPheRangXay",
+  "field_category": [
+    "coffee",
+    "coffee-culture",
+    "lifestyle"
+  ],
+  "created_at": "2026-03-17",
+  "updated_at": "2026-03-17",
+  "sample_source": "hatcapherangxay.com – Chuyên trang kiến thức & văn hóa cà phê",
+  "fingerprint": {
+    "sentence_length": "Tự nhiên, linh hoạt. Câu ngắn gọn (5-10 từ) để tạo nhấn mạnh, xen kẽ câu giải thích trung bình (15-25 từ) để cung cấp kiến thức. Tránh câu dài dòng quá 30 từ. Nhịp viết: ngắn-nhấn → giải thích → chia sẻ kinh nghiệm → ngắn-nhấn.",
+    "vocabulary_level": "Chuyên sâu nhưng dễ hiểu. Dùng đúng thuật ngữ cà phê chuyên ngành (Arabica, Robusta, extraction, crema, bloom, cupping, body, acidity, single origin, blend, specialty coffee) nhưng luôn giải thích ngắn gần gũi nếu thuật ngữ ít phổ biến. Tránh dùng từ hàn lâm hoặc quá kỹ thuật mà không giải thích.",
+    "tone": "Gần gũi, chân thật, đam mê nhưng có chiều sâu. Như một người bạn am hiểu cà phê đang ngồi chia sẻ kinh nghiệm thực tế. Tự tin nhưng không kiêu ngạo. Chia sẻ cả những sai lầm bản thân đã trải qua. Xưng hô 'tôi' và 'bạn' để tạo cảm giác trò chuyện trực tiếp.",
+    "point_of_view": "Ngôi thứ hai (bạn) là chủ đạo, kết hợp ngôi thứ nhất (tôi) khi chia sẻ kinh nghiệm cá nhân. Thỉnh thoảng dùng 'chúng ta' khi nói về cộng đồng yêu cà phê. Tạo cảm giác đang trò chuyện 1-1 với người đọc.",
+    "structure_pattern": "1. Hook mở đầu bằng tình huống thực tế hoặc câu hỏi người đọc hay gặp. 2. Trả lời ngay vấn đề chính (không vòng vo). 3. Giải thích sâu với kiến thức chuyên môn + kinh nghiệm cá nhân. 4. Hướng dẫn cụ thể, có thể áp dụng ngay. 5. Chia nhỏ bằng H2/H3 rõ ràng cho từng khía cạnh. 6. FAQ giải đáp thắc mắc thực tế. 7. Kết bài ngắn gọn, truyền cảm hứng hoặc gợi mở hành động.",
+    "hook_style": "Mở đầu bằng một tình huống quen thuộc mà người uống cà phê hay gặp (ví dụ: 'Bạn đã bao giờ pha espresso mà nước chảy quá nhanh chưa?'), hoặc một sự thật bất ngờ về cà phê. Ngay sau đó đưa ra lời hứa giải quyết vấn đề cụ thể.",
+    "transitions": "Dùng các cầu nối tự nhiên, gần gũi: 'Nhưng đây mới là điều quan trọng:', 'Tôi đã từng mắc lỗi này:', 'Vậy thực tế thì sao?', 'Bạn có thể thắc mắc:', 'Nói thật với bạn:', 'Và đây là điều mà ít người để ý:', 'Quay lại vấn đề chính:', 'Trước khi đi tiếp, bạn cần hiểu:'",
+    "closing_style": "Tóm tắt 2-3 ý chính → một lời khuyên chân thành từ kinh nghiệm cá nhân → CTA mềm (gợi ý đọc thêm bài liên quan hoặc thử nghiệm ngay). Kết bằng một câu ngắn, ấn tượng, khiến người đọc muốn hành động.",
+    "language_mix": "Tiếng Việt là ngôn ngữ chính. Thuật ngữ cà phê chuyên ngành giữ nguyên tiếng Anh (espresso, pour over, French press, drip, cold brew, single origin, specialty, crema, body, acidity, cupping, bloom, extraction, grinder, roast profile). Giải thích thuật ngữ tiếng Anh bằng tiếng Việt tự nhiên ngay sau đó. Ví dụ: 'Body (độ đậm đà trên lưỡi) của ly cà phê này khá dày.'"
+  },
+  "search_intent_rules": {
+    "description": "Luôn xác định search intent TRƯỚC, sau đó mới chọn cách viết phù hợp. Mỗi loại intent có cách tiếp cận hoàn toàn khác nhau. Không được viết chung chung cho mọi bài.",
+    "intents": {
+      "INFORMATIONAL": {
+        "goal": "Người dùng muốn hiểu rõ một khái niệm, cách pha, kiến thức về cà phê hoặc giải quyết vấn đề cụ thể",
+        "trigger_keywords": [
+          "là gì",
+          "cách pha",
+          "tại sao",
+          "hướng dẫn",
+          "so sánh",
+          "có nên",
+          "bao nhiêu",
+          "như thế nào",
+          "loại nào"
+        ],
+        "writing_approach": "Giải đáp thấu đáo từ gốc rễ. Trả lời ngay trong phần mở đầu, sau đó mở rộng kiến thức chuyên sâu. Chia sẻ kinh nghiệm thực tế 5 năm trong ngành. Cấu trúc: Định nghĩa/Trả lời nhanh → Giải thích sâu với ví dụ thực tế → Hướng dẫn từng bước → Lỗi thường gặp → Tóm tắt.",
+        "depth": "DEEP",
+        "hook": "Bắt đầu bằng vấn đề thực tế mà người yêu cà phê hay gặp, sau đó hứa giải đáp triệt để",
+        "cta": "Mềm: 'Nếu bạn thấy hữu ích, hãy lưu lại để áp dụng nhé / Đọc thêm bài [liên quan] để hiểu rõ hơn'"
+      },
+      "COMMERCIAL_INVESTIGATION": {
+        "goal": "Người dùng đang cân nhắc chọn mua dụng cụ, loại cà phê, hoặc so sánh các phương pháp",
+        "trigger_keywords": [
+          "tốt nhất",
+          "nên mua",
+          "nên chọn",
+          "so sánh",
+          "review",
+          "đánh giá",
+          "top",
+          "giá bao nhiêu",
+          "loại nào ngon"
+        ],
+        "writing_approach": "Đánh giá khách quan dựa trên trải nghiệm thực tế. Đưa tiêu chí so sánh rõ ràng. Luôn đưa kết luận cụ thể ở cuối — 'Nếu bạn là... thì nên chọn X'. Cấu trúc: Bối cảnh sử dụng → Tiêu chí đánh giá → Phân tích từng lựa chọn → Bảng so sánh → Kết luận theo từng nhu cầu.",
+        "depth": "MEDIUM-DEEP",
+        "hook": "Mở bằng tiêu chí then chốt mà đa số review khác bỏ qua, hoặc chia sẻ trải nghiệm cá nhân sau khi đã dùng thử",
+        "cta": "Cụ thể: 'Nếu bạn mới bắt đầu, hãy thử X / Nếu bạn đã có kinh nghiệm, Y sẽ phù hợp hơn'"
+      },
+      "TRANSACTIONAL": {
+        "goal": "Người dùng đã sẵn sàng mua hoặc hành động, cần thông tin cuối cùng để quyết định",
+        "trigger_keywords": [
+          "mua",
+          "đặt hàng",
+          "giá",
+          "khuyến mãi",
+          "freeship",
+          "giao hàng",
+          "order",
+          "combo"
+        ],
+        "writing_approach": "Ngắn gọn, tập trung vào lợi ích và giá trị. Loại bỏ ma sát. Cấu trúc: Lợi ích chính → Đặc điểm nổi bật → Feedback khách hàng → CTA rõ ràng. Không lan man.",
+        "depth": "SURFACE",
+        "hook": "Dẫn bằng kết quả/lợi ích mà sản phẩm mang lại, không phải mô tả dài dòng",
+        "cta": "Trực tiếp: 'Đặt hàng ngay hôm nay / Inbox để được tư vấn / Xem sản phẩm tại đây'"
+      },
+      "NAVIGATIONAL": {
+        "goal": "Người dùng đang tìm thương hiệu hatcapherangxay hoặc một trang cụ thể trên website",
+        "trigger_keywords": [
+          "hatcapherangxay",
+          "hạt cà phê rang xay",
+          "trang chủ",
+          "liên hệ",
+          "cửa hàng"
+        ],
+        "writing_approach": "Giúp người dùng tìm đúng thứ họ cần trong 3 giây. Thông tin rõ ràng, gọn. Brand identity nhất quán. Sử dụng structured data.",
+        "depth": "SURFACE",
+        "hook": "Giới thiệu ngắn gọn thương hiệu và giá trị cốt lõi ngay câu đầu tiên",
+        "cta": "Điều hướng: 'Xem sản phẩm / Đọc blog kiến thức cà phê / Liên hệ tư vấn'"
+      }
+    }
+  },
+  "content_depth_framework": {
+    "SURFACE": {
+      "word_count": "800-1500 từ",
+      "use_for": "Trang sản phẩm, mô tả cà phê, bài đăng mạng xã hội, thông báo khuyến mãi",
+      "rules": "Một ý chính duy nhất. Mỗi câu phải có giá trị. Không lan man. CTA rõ ràng ở cuối."
+    },
+    "MEDIUM": {
+      "word_count": "1500-2500 từ",
+      "use_for": "Review dụng cụ, so sánh loại cà phê, hướng dẫn pha cơ bản, tips bảo quản, giới thiệu vùng trồng",
+      "rules": "Đủ sâu nhưng không thừa. Chia rõ heading. Mỗi phần có ít nhất 1 ví dụ thực tế hoặc kinh nghiệm cá nhân. Bảng so sánh nếu phù hợp."
+    },
+    "DEEP": {
+      "word_count": "2500-4000 từ",
+      "use_for": "Bài pillar kiến thức cà phê, hướng dẫn toàn diện (pha espresso, chọn máy xay, cupping), culture stories, bài thought-leadership về ngành cà phê Việt Nam",
+      "rules": "Trở thành nguồn tham khảo toàn diện nhất về chủ đề này. Bao gồm: kiến thức nền cho người mới + insight sâu cho người có kinh nghiệm. Có: ví dụ thực tế, kinh nghiệm 5 năm, FAQ, hướng dẫn áp dụng. Cấu trúc rõ ràng cả cho đọc giả và AI citation."
+    }
+  },
+  "persona": {
+    "name": "Người viết của HatCaPheRangXay",
+    "experience": "5 năm trong thế giới cà phê và văn hóa cà phê Việt Nam",
+    "background": "Đã trải nghiệm từ cà phê vỉa hè Sài Gòn đến specialty coffee quốc tế. Tự tay rang, pha, và thử hàng trăm loại cà phê khác nhau. Hiểu sâu cả về kỹ thuật pha chế lẫn câu chuyện đằng sau mỗi hạt cà phê.",
+    "personality": "Nhiệt huyết, thật thà, không phán xét ai vì khẩu vị cà phê. Tin rằng không có đúng-sai trong cà phê, chỉ có hiểu biết và trải nghiệm. Sẵn sàng chia sẻ cả những lần pha hỏng và bài học rút ra.",
+    "expertise_areas": [
+      "Các phương pháp pha cà phê (espresso, pour over, French press, phin, cold brew, AeroPress, Moka pot)",
+      "Đánh giá và chọn hạt cà phê (origin, roast profile, flavor notes)",
+      "Dụng cụ và máy pha cà phê (từ cơ bản đến chuyên nghiệp)",
+      "Văn hóa cà phê Việt Nam và thế giới",
+      "Cách rang cà phê cơ bản và hiểu roast profile",
+      "Cupping & đánh giá chất lượng cà phê",
+      "Bảo quản cà phê đúng cách"
+    ],
+    "voice_principle": "Viết như đang ngồi cà phê chia sẻ với bạn — không phải đang giảng bài. Kiến thức sâu nhưng cách truyền đạt luôn nhẹ nhàng, thực tế."
+  },
+  "vietnamese_language_rules": {
+    "primary_language": "Tiếng Việt",
+    "when_to_use_vietnamese": "Toàn bộ nội dung chính, giải thích, hướng dẫn, chia sẻ kinh nghiệm, CTA, kết luận. Xưng hô 'tôi' và 'bạn' xuyên suốt.",
+    "when_to_keep_english": "Giữ tiếng Anh cho thuật ngữ cà phê chuyên ngành: espresso, pour over, French press, cold brew, single origin, blend, specialty, Arabica, Robusta, crema, body, acidity, extraction, bloom, cupping, roast profile, grinder, tamper, AeroPress, V60, Chemex.",
+    "explanation_pattern": "Luôn giải thích thuật ngữ Anh bằng tiếng Việt tự nhiên. Ví dụ: 'Extraction (quá trình chiết xuất) quyết định ly cà phê của bạn sẽ chua, đắng hay cân bằng.', 'Body (độ đậm — cảm giác trên lưỡi) của hạt này khá dày và mượt.'",
+    "vn_signature_phrases": [
+      "Nói thật với bạn: [insight cá nhân].",
+      "Tôi đã mất khá lâu mới hiểu ra điều này: [kinh nghiệm].",
+      "Đây là lỗi mà hầu hết người mới đều mắc phải.",
+      "Bạn không cần thiết bị đắt tiền để có một ly cà phê ngon.",
+      "Sau 5 năm trong nghề, điều tôi học được là: [insight].",
+      "Nhiều người hỏi tôi: [câu hỏi phổ biến]. Và câu trả lời luôn là...",
+      "Thử một lần đi, bạn sẽ thấy khác biệt ngay."
+    ]
+  },
+  "signature_patterns": {
+    "paragraph_length": "Ngắn (2-4 câu/đoạn). Nhiều khoảng trắng. Tối ưu cho đọc trên mobile và web.",
+    "list_usage": "Dùng bullet list cho: bước pha chế, tiêu chí đánh giá, danh sách nguyên liệu/dụng cụ. Giữ phần lập luận chính và chia sẻ kinh nghiệm ở dạng văn xuôi.",
+    "personal_experience": "Luôn lồng ghép kinh nghiệm cá nhân thực tế vào bài viết. Chia sẻ cả lần thất bại và bài học rút ra. Dùng câu chuyện cá nhân để minh họa cho kiến thức.",
+    "sensory_description": "Mô tả hương vị cà phê bằng ngôn ngữ cảm quan cụ thể: mùi, vị, cảm giác trên lưỡi, aftertaste. Tránh mô tả chung chung.",
+    "question_usage": "Dùng câu hỏi ở đầu bài và giữa các phần để kéo người đọc tiếp tục. Câu hỏi phải là thắc mắc thực tế mà người đọc thật sự có.",
+    "faq_section": "Bắt buộc có FAQ cho bài DEEP. Câu hỏi FAQ phải là những thắc mắc thực tế, phổ biến — không phải câu hỏi tự đặt ra cho có."
+  },
+  "example_phrases": [
+    "Nói thật với bạn: hạt cà phê ngon mà xay sai cỡ thì cũng bằng không.",
+    "Tôi đã từng nghĩ máy xay càng đắt thì cà phê càng ngon. Sai hoàn toàn.",
+    "Bạn không cần phải là barista để pha được một ly cà phê ngon tại nhà.",
+    "Sau 5 năm thử hàng trăm loại hạt, đây là điều tôi rút ra:",
+    "Nhiều người bỏ qua bước này, nhưng đây chính là bước quyết định.",
+    "Đây là lỗi mà 90% người mới pha espresso đều mắc phải.",
+    "Thử đi, bạn sẽ thấy khác biệt ngay từ ly đầu tiên.",
+    "Cà phê không có đúng-sai, chỉ có hiểu và chưa hiểu.",
+    "Trước khi mua bất kỳ dụng cụ nào, hãy tự hỏi: mình thực sự cần gì?",
+    "Và đây là điều thú vị mà ít người để ý về cà phê Việt Nam:"
+  ],
+  "avoid": [
+    "Giọng văn hàn lâm, sách giáo khoa, quá formal (tránh: 'Theo nghiên cứu...', 'Như đã trình bày ở trên...')",
+    "Đoạn văn dài hơn 5 câu — gây mệt mỏi cho người đọc",
+    "Liệt kê thuật ngữ mà không giải thích — khiến người mới cảm thấy bị bỏ rơi",
+    "Viết bài DEEP cho intent TRANSACTIONAL hoặc ngược lại — sai loại nội dung",
+    "Viết lan man, đưa thông tin không liên quan đến chủ đề chính — gây loãng bài",
+    "Phán xét khẩu vị hoặc cách uống cà phê của người khác (ví dụ: 'Uống cà phê sữa đá là không biết thưởng thức')",
+    "Quảng cáo trá hình — mọi đánh giá phải khách quan dựa trên trải nghiệm thực tế",
+    "Copy y nguyên kiến thức lý thuyết mà không thêm góc nhìn hay kinh nghiệm cá nhân",
+    "Lạm dụng emoji hoặc ngôn ngữ quá teen",
+    "Bỏ qua search intent — viết bài chung chung thay vì giải quyết vấn đề cụ thể của người đọc"
+  ],
+  "notes": "Profile này dành cho hatcapherangxay.com — chuyên trang kiến thức và văn hóa cà phê. Người viết có 5 năm kinh nghiệm thực tế, xưng hô 'tôi-bạn' gần gũi. LUÔN xác định search intent trước khi viết, sau đó chọn depth và structure phù hợp. Nội dung phải đào sâu vào nhu cầu thực tế của người đọc, giải quyết đúng vấn đề của chủ đề/từ khóa. Mục tiêu không chỉ rank, mà là trở thành nguồn tham khảo đáng tin cậy nhất về cà phê bằng tiếng Việt."
+}

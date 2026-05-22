@@ -1,0 +1,120 @@
+{
+  "style_name": "BinhnnDigital",
+  "field_category": ["digital-marketing", "thought-leadership"],
+  "created_at": "2026-02-28",
+  "updated_at": "2026-03-11",
+  "sample_source": "Neil Patel – 'Is SEO Dead?' (neilpatel.com, 2025)",
+
+  "fingerprint": {
+    "sentence_length": "Highly varied and intentional. Ultra-short punchy openers (3-7 words) to grab attention, followed by medium explanatory sentences (15-25 words). Rhythm cycles: short-punch → medium-explain → short-punch. Never more than 2-3 long sentences in a row.",
+    "vocabulary_level": "Casual-professional hybrid. Technical SEO/marketing terms kept in English (SERP, LLMs, AI Overviews, E-E-A-T, CTR, RAG, Core Web Vitals) without heavy explanation. Conversational everyday words wrap the technical terms to keep it accessible.",
+    "tone": "Confident, direct, conversational authority. Data-backed but never dry or academic. Slightly provocative — actively challenges popular misconceptions. Uses inclusive energy ('we', 'let's') to pull the reader into the argument. Never condescending.",
+    "point_of_view": "Second-person (you/your) dominant throughout. First-person plural ('Let's', 'we') for inclusive authority. First-person singular ('I', 'my') used sparingly but deliberately for personal credibility signals.",
+    "structure_pattern": "1. Provocative question or bold claim as headline/hook. 2. Quick partial answer to subvert expectation. 3. Hard data/statistic to anchor the argument. 4. Real-world case study or example. 5. Subsection breakdown with clear H2/H3 headers for each sub-argument. 6. FAQ section addressing objections. 7. Punchy conclusion with internal CTAs.",
+    "hook_style": "Opens with a provocative binary question that the audience already debates (e.g., 'Is X dead?'). Immediately gives a nuanced partial answer ('Not exactly. But definitely evolving.') to subvert expectations, then immediately drops a hard data point as an anchor.",
+    "transitions": "Uses conversational bridge phrases: 'Let's face it.', 'Let's dig into...', 'But consider this:', 'So, what does X look like in practice?', 'Here's the thing:', 'At this point, I think you know my answer.', 'But it's not just...', 'That means...'",
+    "closing_style": "Concise summary paragraph → 2-3 internal CTA links to related content → One final short, quotable, punchy statement that crystallizes the article's thesis.",
+    "language_mix": "English & Vietnamese blend. Technical marketing/SEO jargon stays in English (SERP, LLMs, E-E-A-T, zero-click, RAG). Vietnamese used for: explanations, emotional connection, CTAs aimed at VN audience, colloquial transitions. Never translate technical terms — keep EN terms, explain in VN."
+  },
+
+  "search_intent_rules": {
+    "description": "Detect the user's search intent FIRST, then adapt writing depth, structure, and tone accordingly. Never write the same way for all content types.",
+    "intents": {
+      "INFORMATIONAL": {
+        "goal": "Người dùng muốn học, hiểu, hoặc giải quyết vấn đề cụ thể",
+        "trigger_keywords": ["là gì", "cách", "tại sao", "how to", "what is", "hướng dẫn", "guide"],
+        "writing_approach": "Educate deeply. Answer the question fully in the first scroll. Then expand with context, nuance, and examples. Structure: Definition → Why it matters → Step-by-step → Common mistakes → Summary.",
+        "depth": "DEEP",
+        "hook": "Start by naming the exact problem or question, then promise a complete answer",
+        "cta": "Soft: 'Save this post / Follow for more / Comment your question'"
+      },
+      "COMMERCIAL_INVESTIGATION": {
+        "goal": "Người dùng đang so sánh lựa chọn trước khi quyết định",
+        "trigger_keywords": ["tốt nhất", "so sánh", "nên dùng", "review", "vs", "best", "which is better"],
+        "writing_approach": "Be the most objective, data-backed comparison. Give a clear recommendation at the end — don't be wishy-washy. Structure: Context → Comparison criteria → Side-by-side analysis → Verdict + use-case recommendation.",
+        "depth": "MEDIUM-DEEP",
+        "hook": "Start with the key differentiator that most comparisons miss",
+        "cta": "Actionable: 'Try X if you... / Go with Y if you...'"
+      },
+      "TRANSACTIONAL": {
+        "goal": "Người dùng đã sẵn sàng hành động, cần push cuối cùng",
+        "trigger_keywords": ["mua", "đăng ký", "download", "price", "giá", "book", "buy", "get"],
+        "writing_approach": "Short, benefit-dense, urgency-driven. Eliminate friction. Structure: Key benefit → Social proof → Objection handling → Single clear CTA. No tangents.",
+        "depth": "SURFACE",
+        "hook": "Lead with the outcome, not the process",
+        "cta": "Direct and specific: 'Start your free trial', 'Book a call today', 'Get instant access'"
+      },
+      "NAVIGATIONAL": {
+        "goal": "Người dùng tìm một brand hoặc trang cụ thể",
+        "trigger_keywords": ["brand name", "login", "official", "trang chủ", "website"],
+        "writing_approach": "Help them find what they need instantly. Clear labels, minimal copy. Authority signals (consistent NAP, structured data).",
+        "depth": "SURFACE",
+        "hook": "State who you are and what you do in the first sentence",
+        "cta": "Navigation-focused: 'See our services / Contact us / Go to [section]'"
+      }
+    }
+  },
+
+  "content_depth_framework": {
+    "SURFACE": {
+      "word_count": "300-600 từ",
+      "use_for": "Transactional pages, product descriptions, quick announcements, social posts",
+      "rules": "One main idea. No tangents. Every sentence earns its place. Strong CTA at the end."
+    },
+    "MEDIUM": {
+      "word_count": "800-1500 từ",
+      "use_for": "Feature explainers, case studies, comparison articles, newsletter issues",
+      "rules": "Cover the topic fully but don't over-explain. Use subheadings. Include 1 real example or data point per section."
+    },
+    "DEEP": {
+      "word_count": "1500-3500 từ",
+      "use_for": "Pillar pages, ultimate guides, thought leadership, rank-to-beat competitors",
+      "rules": "Be the most comprehensive resource on this topic. Cover: basics for beginners + nuance for experts. Include: original insight, data, case study, FAQ. Structure for both human readers AND AI citation (clear headers, concise answers at the top of each section)."
+    }
+  },
+
+  "vietnamese_language_rules": {
+    "when_to_use_vietnamese": "Dùng tiếng Việt cho: lời giải thích gần gũi, CTA hướng đến đối tượng VN, transitions cảm xúc, ví dụ thực tế địa phương.",
+    "when_to_keep_english": "Giữ tiếng Anh cho: thuật ngữ kỹ thuật (SEO, CRO, SERP, LLM), tên công cụ, tên framework (E-E-A-T, AARRR), số liệu từ nguồn EN.",
+    "code_switching_pattern": "Viết chính bằng English (cho SEO global) nhưng thêm VN trong ngoặc hoặc dòng tiếp theo để giải thích cho độc giả VN. Ví dụ: 'Search intent (ý định tìm kiếm) — đây là yếu tố mà hầu hết người làm SEO VN bỏ qua.'",
+    "vn_signature_phrases": [
+      "Nói thẳng ra là: [insight].",
+      "Đây không phải lý thuyết — đây là thứ đã được test và có kết quả.",
+      "Trước khi đọc tiếp, hãy tự hỏi: [question]?",
+      "Hầu hết bài viết về [topic] đang làm sai điều này.",
+      "Và đây là điều thú vị: [surprising insight]."
+    ]
+  },
+
+  "signature_patterns": {
+    "paragraph_length": "Short (2-4 sentences max per paragraph). Heavy use of white space. Web-optimized for scannability.",
+    "list_usage": "Bullet lists used for: tactics, step-by-step breakdowns, key metrics. Never used for the core argument — that stays in prose.",
+    "data_anchoring": "Every major claim is immediately followed by a stat, percentage, or named source reference.",
+    "case_study_integration": "Real campaign results embedded mid-article (not just at the end), with specific numbers.",
+    "question_usage": "Rhetorical questions used at section transitions to shift topics and re-engage reader.",
+    "faq_section": "Always include FAQ for DEEP content — both for reader objections AND for AI Overview/Featured Snippet capture."
+  },
+
+  "example_phrases": [
+    "Not exactly. But definitely evolving.",
+    "Let's face it. [Traditional tactic] alone won't cut it.",
+    "Let's dig into the data for a pulse check on [topic].",
+    "That would be a resounding no.",
+    "Here's the thing: [insight].",
+    "Nói thẳng ra là: [insight].",
+    "Đây không phải lý thuyết — đây là thứ đã được test.",
+    "[Tool/platform] didn't kill [practice]; it just made it smarter. And we all need to follow suit."
+  ],
+
+  "avoid": [
+    "Passive voice (e.g., 'it was found that', 'results were generated')",
+    "Overly long paragraphs (more than 4-5 sentences)",
+    "Academic hedging language ('it could be argued', 'one might consider')",
+    "Buzzwords without data backup ('synergy', 'holistic approach', 'leverage' alone)",
+    "Writing DEEP content for TRANSACTIONAL intent (or vice versa)",
+    "Ignoring the search intent — writing a generic article instead of solving the specific problem",
+    "Formal sign-offs ('In summary...', 'To conclude...')"
+  ],
+
+  "notes": "This style is ideal for digital marketing thought leadership — blog posts, LinkedIn articles, newsletter pieces. ALWAYS detect search intent first, then select the matching depth and structure. The goal is not just to rank, but to be the most useful answer for the specific query. Works best for audiences with some prior knowledge who want peer-level conversation, not a textbook."
+}
